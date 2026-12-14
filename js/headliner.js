@@ -25,36 +25,20 @@
   };
   const tick = (_, ms) => {
     for (let left = Math.min(ms, 50) / 1000; left > 0; left -= .004) { const dt = Math.min(left, .004); v += (36 * (goal - pos) - 12 * v) * dt; pos += v * dt; }   // critically damped: no bounce
-    if (Math.abs(goal - pos) < .0005 && Math.abs(v) < .002) { pos = goal; v = 0; moving = false; gsap.ticker.remove(tick); films(); }
+    if (Math.abs(goal - pos) < .0005 && Math.abs(v) < .002) { pos = goal; v = 0; moving = false; gsap.ticker.remove(tick); }
     draw();
   };
   const show = j => {
-    if (anim && goal !== j) { goal = j; if (!moving) { moving = true; gsap.ticker.add(tick); } films(); }
+    if (anim && goal !== j) { goal = j; if (!moving) { moving = true; gsap.ticker.add(tick); } }
     if (j === at) return; at = j;
     infs.forEach((x, k) => x.classList.toggle('is-on', k === j)); dots.forEach((x, k) => x.setAttribute('aria-current', k === j));
     if (!anim) { els.forEach((x, k) => x.classList.toggle('is-on', k === j)); acts.forEach((x, k) => x.style.visibility = k === j ? 'visible' : 'hidden'); }
   };
-  // The turning film of each burger. Safari needs HEVC, the others WebM; if the film has no see-through ground here, the photo stays.
-  let near = false, paused = false; const vids = [], ext = /apple/i.test(navigator.vendor) ? '.mp4' : '.webm', stop = $('.bill__pause');
-  const film = k => {
-    if (!acts[k] || vids[k] || (navigator.connection && navigator.connection.saveData)) return;
-    const f = vids[k] = document.createElement('video'); Object.assign(f, { muted: true, loop: true, playsInline: true, preload: 'auto', src: acts[k].dataset.spin + (small ? '-s' : '') + ext }); f.setAttribute('playsinline', ''); f.setAttribute('muted', '');
-    f.addEventListener('loadeddata', () => {
-      const c = document.createElement('canvas'); c.width = c.height = 8; const x = c.getContext('2d'); x.drawImage(f, 0, 0, 8, 8);
-      try { if (x.getImageData(0, 0, 1, 1).data[3] > 40) return f.remove(); } catch (e) { return f.remove(); }
-      f.ok = true; stop.hidden = false; films();
-    }, { once: true });
-    f.addEventListener('playing', () => acts[k].classList.add('is-spinning'));
-    acts[k].append(f);
-  };
-  const films = () => { if (!anim || !near) return vids.forEach(f => f.pause()); const g = Math.max(goal, 0); film(g); film(g + 1); vids.forEach((f, k) => { if (f.ok && !paused && Math.abs(k - pos) < 1.001 && (k === g || moving)) f.paused && f.play().catch(() => {}); else f.pause(); }); };
-  stop.addEventListener('click', () => { paused = !paused; stop.classList.toggle('is-paused', paused); stop.setAttribute('aria-label', paused ? 'Start the spinning burgers' : 'Pause the spinning burgers'); films(); });
   const go = j => { if (!anim) return show(j); const top = bill.offsetTop + (bill.offsetHeight - innerHeight) * ((j + .5) / acts.length); window.__lenis ? __lenis.scrollTo(top, { duration: 1.1 }) : scrollTo({ top, behavior: 'smooth' }); };
   dots.forEach((d, j) => d.addEventListener('click', () => go(j)));
 
   if (!anim) return;
   draw();
-  new IntersectionObserver(([e]) => { near = e.isIntersecting; films(); }, { rootMargin: '-1px 0px' }).observe(bill);
   ScrollTrigger.create({ trigger: bill, start: 'top 72%', once: true, onEnter: () => goal < 0 && show(0) });
   ScrollTrigger.create({ trigger: bill, start: 'top top', end: 'bottom bottom', onUpdate: s => show(Math.min(acts.length - 1, Math.floor(s.progress * acts.length))) });
   if (matchMedia('(hover: hover) and (min-width: 900px)').matches) {
