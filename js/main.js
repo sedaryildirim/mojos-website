@@ -248,7 +248,7 @@
     fab.classList.toggle('is-away', on.size > 0);
     requestAnimationFrame(() => html.classList.remove('fab-wait'));   // shown only once it knows whether to step aside
   });
-  document.querySelectorAll('.hero__cta, .order__cols, .foot').forEach(el => io.observe(el));
+  document.querySelectorAll('.hero__cta, .bill__cta, .order__cols, .foot').forEach(el => io.observe(el));
 })();
 
 /* Chooser: "Open now" or when it opens next, in island time (Asia/Bangkok), worked out each time the chooser opens */

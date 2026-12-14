@@ -1,0 +1,35 @@
+/* Headliner: giant burger names with the real burger in front, between the landing and "4 branches" */
+.bill { position: relative; height: 480vh; }
+.bill__pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--black); }
+.bill__names { position: absolute; inset: var(--hh) 0 0; }
+.nm { position: absolute; left: 0; right: 0; top: clamp(10px, 2.4vh, 26px); display: flex; flex-direction: column; align-items: center; font: 400 10vw/.8 var(--display); color: var(--red); letter-spacing: -.005em; white-space: nowrap; visibility: hidden; }
+.nm.is-on { visibility: visible; }
+.nm span { display: block; overflow: hidden; padding: .05em .03em 0; margin-bottom: -.02em; } .nm i { display: inline-block; font-style: normal; white-space: pre; }
+.bill__acts { position: absolute; inset: var(--hh) 0 0; pointer-events: none; }
+.act { position: absolute; --w: min(49vw, 80vh); left: 50%; bottom: 1.5vh; width: var(--w); height: auto; max-width: none; margin-left: calc(var(--w) / -2); visibility: hidden; will-change: transform; }
+.act:first-child { visibility: visible; }
+.act img { display: block; width: 100%; height: auto; } .act video { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; opacity: 0; transition: opacity .25s linear; }
+.act img { transition: opacity .25s linear .2s; } .act.is-spinning video { opacity: 1; } .act.is-spinning img { opacity: 0; }   /* the photo waits under the film until it runs */
+.bill__pause { position: absolute; right: calc(var(--pad) - 12px); top: calc(var(--hh) + 8px); width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; color: var(--white); cursor: pointer; } .bill__pause[hidden] { display: none; }
+.bill__pause i { width: 12px; height: 14px; border: solid currentColor; border-width: 0 4px; } .bill__pause.is-paused i { width: 0; height: 0; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent currentColor; }
+.bill__foot { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(28px, 5vh, 52px); display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+.bill__info { position: relative; flex: 0 1 250px; min-height: 8.4rem; }
+.inf { position: absolute; inset: auto 0 0; opacity: 0; visibility: hidden; transform: translateY(14px); transition: opacity .45s var(--ease), transform .6s var(--ease), visibility .45s; }
+.inf.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: .3s; }
+.inf h3 { font: 400 2.3rem/1 var(--display); } .inf h3 b { font-weight: 400; color: var(--red-t); margin-left: .3em; } .inf p { margin-top: 8px; color: var(--soft); line-height: 1.4; }
+.bill__dots { position: absolute; right: calc(var(--pad) - 12px); top: 70%; transform: translateY(-50%); }
+.bill__dots li { display: flex; justify-content: flex-end; }
+.bill__dots button { display: flex; align-items: center; justify-content: flex-end; gap: 12px; min-height: 40px; padding: 0 12px; border: 0; background: none; color: var(--white); cursor: pointer; font: 400 1.05rem/1 var(--cond); }
+.bill__dots button::after { content: ''; width: 18px; height: 2px; background: currentColor; transition: width .5s var(--ease), background .3s; }
+.bill__dots span { opacity: 0; transform: translateX(8px); transition: opacity .3s, transform .4s var(--ease); } .bill__dots li:hover span, .bill__dots button:focus-visible span { opacity: 1; transform: none; }
+.bill__dots [aria-current="true"]::after { width: 44px; background: var(--red); }
+.bill__cta { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (min-width: 760px) and (max-aspect-ratio: 1/1) { .act { --w: 94vw; bottom: 230px; } .bill__pause { top: auto; bottom: 112px; } }
+@media (max-width: 759px) {
+  .bill { height: 420vh; } .nm { top: 12px; } .act { --w: 116vw; bottom: 204px; } .bill__dots { display: none; }
+  .bill__pause { top: auto; bottom: 148px; }
+  .bill__foot { flex-direction: column; align-items: stretch; gap: 18px; bottom: 26px; } .bill__info { flex: none; min-height: 8rem; } .bill__cta .btn { flex: 1; padding: 0 .6em; letter-spacing: .1em; }
+}
+html:not(.motion) .bill { height: auto; } html:not(.motion) .bill__pin { position: relative; } html:not(.js) .bill__dots { display: none; }
+/* the landing photo melts into this section instead of ending on a hard line */
+.bill::before { content: ''; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 12vh; background: linear-gradient(transparent, var(--black)); pointer-events: none; }
