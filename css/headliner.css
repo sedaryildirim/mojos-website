@@ -1,5 +1,8 @@
 /* Headliner: giant burger names with the real burger in front, between the landing and "4 branches" */
-.bill { position: relative; height: 480vh; }
+.bill { position: relative; --step: 100vh; height: calc(100vh + 4 * var(--step)); height: calc(100svh + 4 * var(--step)); }   /* --step: scrolling per burger; shorter on touch, so a light swipe is enough */
+.bill-snap .bill { --step: 60vh; --step: 60svh; }
+/* touch screens: the page stops at every burger, however hard the swipe (marks are added by headliner.js) */
+html.bill-snap { scroll-snap-type: y proximity; } html.bill-snap.bill-hold { scroll-snap-type: y mandatory; } html.bill-hold .hero { scroll-snap-align: start; scroll-snap-stop: always; } html:not(.bill-hold) .bill__stop:last-child { scroll-snap-align: none; } .bill__stop { position: absolute; left: 0; width: 1px; height: 1px; scroll-snap-align: start; scroll-snap-stop: always; pointer-events: none; }
 .bill__pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--black); }
 .bill__names { position: absolute; inset: var(--hh) 0 0; }
 .nm { position: absolute; left: 0; right: 0; top: clamp(10px, 2.4vh, 26px); display: flex; flex-direction: column; align-items: center; font: 400 10vw/.8 var(--display); color: var(--red); letter-spacing: -.005em; white-space: nowrap; visibility: hidden; }
@@ -23,7 +26,7 @@
 .bill__cta { display: flex; flex-wrap: wrap; gap: 12px; }
 @media (min-width: 760px) and (max-aspect-ratio: 1/1) { .act { --w: 94vw; bottom: 230px; } }
 @media (max-width: 759px) {
-  .bill { height: 420vh; } .nm { top: 12px; } .act { --w: 116vw; bottom: 204px; } .bill__dots { display: none; }
+  .nm { top: 12px; } .act { --w: 116vw; bottom: 204px; } .bill__dots { display: none; }
   .bill__foot { flex-direction: column; align-items: stretch; gap: 18px; bottom: 26px; } .bill__info { flex: none; min-height: 8rem; } .bill__cta .btn { flex: 1; padding: 0 .6em; letter-spacing: .1em; }
 }
 html:not(.motion) .bill { height: auto; } html:not(.motion) .bill__pin { position: relative; } html:not(.js) .bill__dots { display: none; }

@@ -12,7 +12,7 @@
   const hh = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hh'));
   let lenis = null;
   const startLenis = () => {
-    lenis = window.__lenis = new Lenis({ lerp: .1 });
+    lenis = window.__lenis = new Lenis({ lerp: .1, virtualScroll: e => !(window.__billWheel && window.__billWheel(e)) });
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(t => lenis.raf(t * 1000));
     gsap.ticker.lagSmoothing(0);
