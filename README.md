@@ -5,6 +5,7 @@ Mojo's, rock 'n' roll burgers: 4 branches on 2 islands (Chaloklum and Thong Sala
 A static one-page site with no build step: `index.html`, `css/`, `js/` (GSAP, ScrollTrigger and Lenis in `js/vendor/`), `fonts/` (self-hosted) and `img/`. GitHub Pages serves it from `main` at https://mojosth.com (the `CNAME` file; DNS at Cloudflare, domain registered with ELITEWEB.Co / Wild West Domains). Search engines are allowed since v2.3. The design source is in the CDC Google Drive, under `Websites/Mojos/` (`PRODUCT.md`, `DESIGN.md` and the mock-ups).
 
 ## Versions
+- **v2.6** (tag `v2.6`, 16 Dec 2026): menu PDF at `/menu.pdf` (the v9 menu that matches the page) and a Download link in the menu section. At the new menu's launch, replace `menu.pdf` with the 12 Dec PDF and update the menu section together.
 - **v2.5** (tag `v2.5`, 16 Dec 2026): SEO: `sitemap.xml` (named in `robots.txt`), share previews (`img/og-share.jpg`), site icons, branch details for Google (JSON-LD in `index.html`), own `404.html`.
 - **v2.3** (tag `v2.3`, 16 Dec 2026): live on mojosth.com; `CNAME`, canonical link, search engines allowed. The old github.io address redirects there.
 - **v2.2** (tag `v2.2`, 14 Dec 2026): v2.1 with the Headliner moving one burger per swipe or scroll, and quicker changes.
