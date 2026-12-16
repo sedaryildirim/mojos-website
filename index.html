@@ -8,6 +8,12 @@
 <meta name="description" content="Mojo's: rock 'n' roll burgers. 4 branches on 2 islands: Lamai and Nathon on Koh Samui, Chaloklum and Thong Sala on Koh Phangan. Order on GrabFood or KPG Delivery. Sunday roast at Lamai.">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="css/headliner.css">
+<link rel="stylesheet" href="booking/booking.css">
+<script>/* Online bookings (Lamai only), switched on and off on the staff page at reservations.mojosth.com (Rules). Off, the default:
+   every [data-booking] part stays hidden and the page looks as it always has. The last answer is remembered so it does not jump;
+   a guest's own booking link (#booking=...) always shows the form. */
+(function (h) { var on = /^#booking=/.test(location.hash); try { on = on || localStorage.getItem("bookingOpen") === "1"; } catch (e) {} h.classList.toggle("booking-on", on);
+fetch("https://reservations.mojosth.com/api/booking/status").then(function (r) { return r.json(); }).then(function (j) { h.classList.toggle("booking-on", j.open || /^#booking=/.test(location.hash)); try { localStorage.setItem("bookingOpen", j.open ? "1" : "0"); } catch (e) {} }).catch(function () {}); })(document.documentElement);</script>
 <link rel="preload" href="img/mojos-logo-white-1960.png" as="image" fetchpriority="high">
 <script>/* dark mode = Neon diner, light mode = Cream: follows the phone or computer setting unless the visitor picks one */
 try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !== "cream") pal = matchMedia("(prefers-color-scheme: light)").matches ? "cream" : "diner"; document.documentElement.dataset.palette = pal; } catch (e) {}</script>
@@ -27,6 +33,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
     <a href="#menu">Menu</a>
     <a href="#roast">Sunday roast</a>
     <a href="#branches">Branches</a>
+    <a href="#book" data-booking>Book</a>
   </nav>
   <a class="btn btn--red top__order" href="#order" data-open-order>Order now</a>
   <button type="button" class="mode"><span class="mode__icon" aria-hidden="true"></span><span class="mode__label">Auto</span></button>
@@ -267,7 +274,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
     <header class="roast__head reveal">
       <p class="kicker">Lamai only &middot; Koh Samui</p>
       <h2 id="roast-title" class="roast__h">Sunday roast</h2>
-      <p class="roast__when">Every Sunday at Mojo's Lamai, from 12:00 until it runs out. Just walk in.</p>
+      <p class="roast__when">Every Sunday at Mojo's Lamai, from 12:00 until it runs out. <span data-booking-off>Just walk in.</span><span data-booking>Walk in, or book a table below.</span></p>
     </header>
     <div class="roast__cols">
       <div class="reveal">
@@ -290,6 +297,11 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
         </ul>
         <a class="btn btn--line" href="https://maps.app.goo.gl/j266xn1qLNvqVzrd9" target="_blank" rel="noopener">Directions to Lamai<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
+    </div>
+    <div class="book" id="book" role="region" aria-labelledby="book-title" data-booking>
+      <h3 class="sub-h" id="book-title">Book a table at Lamai</h3>
+      <p class="book__note">Any day from 15:00, Sundays from 12:00. Pay on the day.</p>
+      <div class="book__form" data-kaif-booking data-api="https://reservations.mojosth.com"><p>Booking needs JavaScript. Please walk in, we will find you a seat.</p></div>
     </div>
   </div>
 </section>
@@ -417,6 +429,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
     <a href="#menu"><small>02</small><span>Menu</span></a>
     <a href="#roast"><small>03</small><span>Sunday roast</span></a>
     <a href="#branches"><small>04</small><span>Branches</span></a>
+    <a href="#book" data-booking><small>05</small><span>Book a table</span></a>
   </nav>
   <a class="btn btn--red pmenu__order" href="#order">Order now</a>
 </dialog>
@@ -443,6 +456,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
 <script src="js/vendor/gsap.min.js" defer></script>
 <script src="js/vendor/ScrollTrigger.min.js" defer></script>
 <script src="js/main.js"></script>
+<script src="booking/booking.js" defer></script>
 <script src="js/motion.js" defer></script>
 <script src="js/headliner.js" defer></script>
 </body>

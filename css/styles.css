@@ -506,3 +506,14 @@ html:not(.motion) .fab { transition: none; }
 
 /* Phones and tablets: the run opens straight on the first branch; each card already names its island (owner, 20 Nov 2026) */
 @media (max-width: 999px) { .isle-card { display: none; } }
+
+/* Online bookings (Lamai). Hidden unless the bookings staff page has them on (the switch script in the head adds html.booking-on). */
+html:not(.booking-on) [data-booking], html.booking-on [data-booking-off] { display: none !important; }
+.book { margin-top: clamp(50px, 7vw, 90px); padding-top: clamp(40px, 6vw, 70px); border-top: 1px solid var(--hair); }
+.book__note { color: var(--soft); margin: 8px 0 24px; }
+/* the booking form (booking/booking.css) on Mojo's colours, dark or light */
+.book .kb { --ink: var(--white); --shell: var(--black); --teal: var(--red-btn); --muted: var(--soft); --serif: var(--display); --sans: inherit; max-width: 760px; border-color: var(--hair-2); border-radius: 0; }
+.book .kb-opt, .book .kb-form input:not([type="checkbox"]), .book .kb-form textarea, .book .kb-form select { background: transparent; color: var(--white); }
+.book .kb-opt.is-on { background: var(--red-btn); border-color: var(--red-btn); color: var(--on-red); }
+.book .kb-opt[disabled] { color: var(--mute); }
+.book .kb .btn { margin-top: 0; }
