@@ -3,7 +3,7 @@
   const root = document.documentElement, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const small = matchMedia('(max-width: 759px)').matches;
   const infs = $$('.inf'), acts = $$('.act'), dots = $$('.bill__dots button'), box = $('.bill__names'), bill = $('.bill');
-  const names = [["Rock 'n' roll", 'burgers'], ...infs.slice(1).map(x => [x.dataset.name, 'burger'])];
+  const names = [["Rock 'n' roll", 'burgers'], ...infs.slice(1).map(x => [x.dataset.name, x.dataset.kind])];
   const els = names.map(lines => { const d = document.createElement('div'); d.className = 'nm'; d.innerHTML = lines.map(l => `<span>${[...l].map(c => `<i>${c}</i>`).join('')}</span>`).join(''); box.append(d); return d; });
   // each line is sized to fill the width, and the whole name to fit the height
   const fit = () => els.forEach(d => {

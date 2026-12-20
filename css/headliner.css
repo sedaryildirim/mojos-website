@@ -1,5 +1,5 @@
 /* Headliner: giant burger names with the real burger in front, between the landing and "4 branches" */
-.bill { position: relative; --step: 100vh; height: calc(100vh + 4 * var(--step)); height: calc(100svh + 4 * var(--step)); }   /* --step: scrolling per burger; shorter on touch, so a light swipe is enough */
+.bill { position: relative; --step: 100vh; height: calc(100vh + 5 * var(--step)); height: calc(100svh + 5 * var(--step)); }   /* --step: scrolling per burger; shorter on touch, so a light swipe is enough */
 .bill-snap .bill { --step: 60vh; --step: 60svh; }
 /* touch screens: the page stops at every burger, however hard the swipe (marks are added by headliner.js) */
 html.bill-snap { scroll-snap-type: y proximity; } html.bill-snap.bill-hold { scroll-snap-type: y mandatory; } html.bill-hold .hero { scroll-snap-align: start; scroll-snap-stop: always; } html:not(.bill-hold) .bill__stop:last-child { scroll-snap-align: none; } .bill__stop { position: absolute; left: 0; width: 1px; height: 1px; scroll-snap-align: start; scroll-snap-stop: always; pointer-events: none; }
@@ -13,7 +13,7 @@ html.bill-snap { scroll-snap-type: y proximity; } html.bill-snap.bill-hold { scr
 .act:first-child { visibility: visible; }
 .act img { display: block; width: 100%; height: auto; }
 .bill__foot { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(28px, 5vh, 52px); display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
-.bill__info { position: relative; flex: 0 1 250px; min-height: 8.4rem; }
+.bill__info { position: relative; flex: 0 1 290px; min-height: 8.4rem; }
 .inf { position: absolute; inset: auto 0 0; opacity: 0; visibility: hidden; transform: translateY(14px); transition: opacity .45s var(--ease), transform .6s var(--ease), visibility .45s; }
 .inf.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: .3s; }
 .inf h3 { font: 400 2.3rem/1 var(--display); } .inf h3 b { font-weight: 400; color: var(--red-t); margin-left: .3em; } .inf p { margin-top: 8px; color: var(--soft); line-height: 1.4; }

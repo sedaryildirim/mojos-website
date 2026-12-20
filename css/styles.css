@@ -168,6 +168,12 @@ section, [id] { scroll-margin-top: var(--hh); }
 .dish__p { font: 400 1.25rem/1 var(--cond); letter-spacing: .06em; color: var(--white); }
 .dish__d { grid-column: 1 / -1; margin-top: 6px; font-weight: 300; color: var(--soft); max-width: 52ch; }
 .dish__d:empty { display: none; }
+.dish--pic { grid-template-columns: 104px auto 1fr auto; grid-template-rows: auto 1fr; gap: 0 14px; }   /* menu rows with a photo; the roast list has none */
+.dish__img { grid-row: 1 / 3; width: 104px; height: 104px; margin-right: 6px; object-fit: cover; align-self: start; }
+.dish--pic .dish__n { padding-top: 10px; } .dish--pic .dish__d { grid-column: 2 / -1; } .dish--pic .dish__p { white-space: nowrap; }
+@media (max-width: 480px) { .dish--pic { grid-template-columns: 84px auto 1fr auto; gap: 0 10px; } .dish__img { width: 84px; height: 84px; margin-right: 2px; } .dish--pic .dish__n { padding-top: 2px; } .dish--pic .fav { margin-left: 0; } }
+.menu__intro { padding-bottom: 14px; color: var(--soft); max-width: 60ch; }
+.menu__table { max-width: 1400px; margin: 0 auto clamp(24px, 3vw, 44px); padding: 0 var(--pad); } .menu__table img { display: block; width: 100%; height: auto; }
 .fav { display: inline-block; margin-left: 10px; font: 500 .7rem/1 var(--cond); font-style: normal; letter-spacing: .2em; text-transform: uppercase; color: var(--red-t); vertical-align: middle; }
 .hot, .veg { display: inline-block; margin-left: 6px; font: 500 .75rem/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; vertical-align: middle; }
 .hot { color: var(--red-t); }
