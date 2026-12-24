@@ -5,7 +5,7 @@ Mojo's, rock 'n' roll burgers: 4 branches on 2 islands (Chaloklum and Thong Sala
 A static one-page site with no build step: `index.html`, `css/`, `js/` (GSAP, ScrollTrigger and Lenis in `js/vendor/`), `fonts/` (self-hosted) and `img/`. GitHub Pages serves it from `main` at https://mojosth.com (the `CNAME` file; DNS at Cloudflare, domain registered with ELITEWEB.Co / Wild West Domains). Search engines are allowed since v2.3. The design source is in the CDC Google Drive, under `Websites/Mojos/` (`PRODUCT.md`, `DESIGN.md` and the mock-ups).
 
 ## Versions
-- **v2.8** (tag `v2.8`, 24 Dec 2026): review page at `/review/` (not in the sitemap, noindex) for the QR code on the review cards: one button per branch. The buttons open each branch on Google Maps until the direct Google review links are added.
+- **v2.8** (tag `v2.8`, 24 Dec 2026): review page at `/review/` (not in the sitemap, noindex) for the QR code on the review cards: one button per branch. Each button opens that branch's Google review box.
 - **v2.7** (tag `v2.7`, 20 Dec 2026): the new menu (19 Dec 2026 PDF, also at `/menu.pdf`) with a photo on every row; Headliner with 2 burgers, 2 hot dogs and 2 pizzas; new food section, table photo and share image. All real photos; Higgsfield only removed the backgrounds of the six Headliner dishes. When the menu changes, update the menu section, the Headliner prices, the food section and `menu.pdf` together.
 - **v2.6** (tag `v2.6`, 16 Dec 2026): menu PDF at `/menu.pdf` (the v9 menu that matches the page) and a Download link in the menu section.
 - **v2.5** (tag `v2.5`, 16 Dec 2026): SEO: `sitemap.xml` (named in `robots.txt`), share previews (`img/og-share.jpg`), site icons, branch details for Google (JSON-LD in `index.html`), own `404.html`.
