@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-palette="diner">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Leave a Google review for Mojo's Chaloklum, Thong Sala, Lamai or Nathon.">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<title>Leave us a review | Mojo's</title>
+<style>
+@font-face { font-family:'Barlow Condensed'; font-weight:500; src:url(/fonts/barlow-condensed-500.woff2); }
+@font-face { font-family:'Barlow Condensed'; font-weight:600; src:url(/fonts/barlow-condensed-600.woff2); }
+@font-face { font-family:'Bebas Neue'; src:url(/fonts/bebas-neue-400.woff2); }
+:root { --black:#0F1720; --white:#EEF0EC; --soft:#C3CBD1; --mute:#8C99A5; --red:#E23A2C; --red-btn:#D93025; --red-t:#EE5244; --on-red:#fff;
+  --display:'Bebas Neue',Impact,sans-serif; --cond:'Barlow Condensed','Arial Narrow',sans-serif; }
+*,*::before,*::after { box-sizing:border-box; }
+html,body { background:var(--black); color:var(--white); }
+</style>
+<style>
+  body { margin:0; }
+  .rv { min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.4rem; padding:2.5rem 1.25rem; text-align:center; }
+  .rv .logo { width:min(62vw,300px); height:auto; }
+  .rv .dash { width:64px; height:5px; background:var(--red); margin:-.4rem auto 0; }
+  .rv h1 { font-family:var(--display); font-weight:400; font-size:clamp(2.8rem,12vw,4.2rem); line-height:.95; margin:.6rem 0 0; letter-spacing:.01em; }
+  .rv h1 span { color:var(--red); display:block; }
+  .rv p { font-family:var(--cond); font-size:1.15rem; color:var(--soft); margin:0; max-width:30ch; }
+  .rv .isle { font-family:var(--cond); font-weight:600; letter-spacing:.14em; font-size:.9rem; color:var(--red-t); margin:1rem 0 .1rem; text-transform:uppercase; }
+  .rv .branches { display:grid; gap:.7rem; width:min(100%,360px); }
+  .rv .branches a { display:flex; align-items:center; justify-content:space-between; padding:1.05rem 1.3rem; border-radius:999px; background:var(--red-btn); color:var(--on-red); text-decoration:none; font-family:var(--display); font-size:1.7rem; letter-spacing:.03em; line-height:1; }
+  .rv .branches a::after { content:"›"; font-size:2rem; line-height:.6; }
+  .rv .thanks { font-family:var(--cond); font-weight:500; letter-spacing:.3em; font-size:.95rem; color:var(--white); margin-top:1rem; }
+  .rv .home { font-family:var(--cond); color:var(--mute); font-size:1rem; }
+</style>
+</head>
+<body>
+<main class="rv">
+  <img class="logo" src="/img/mojos-logo-white-1960.png" alt="Mojo's" width="1960" height="911">
+  <div class="dash" aria-hidden="true"></div>
+  <h1>Leave us <span>a review</span></h1>
+  <p>Tap the Mojo's you visited to review it on Google.</p>
+  <!-- Each button opens that branch on Google. Swap in the direct "write a review" links (g.page/r/.../review) when the owner sends them. -->
+  <div class="branches">
+    <div class="isle">Koh Phangan</div>
+    <a href="https://maps.app.goo.gl/wGY6K9z6U5o7jAU28">Chaloklum</a>
+    <a href="https://maps.app.goo.gl/n9raTGmfM69uTBPA9">Thong Sala</a>
+    <div class="isle">Koh Samui</div>
+    <a href="https://maps.app.goo.gl/j266xn1qLNvqVzrd9">Lamai</a>
+    <a href="https://maps.app.goo.gl/tS8P7JckbCEsXVNx6">Nathon</a>
+  </div>
+  <div class="thanks">THANK YOU</div>
+  <a class="home" href="/">mojosth.com</a>
+</main>
+</body>
+</html>
