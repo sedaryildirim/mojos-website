@@ -523,3 +523,8 @@ html:not(.booking-on) [data-booking], html.booking-on [data-booking-off] { displ
 .book .kb-opt.is-on { background: var(--red-btn); border-color: var(--red-btn); color: var(--on-red); }
 .book .kb-opt[disabled] { color: var(--mute); }
 .book .kb .btn { margin-top: 0; }
+
+/* Dine-in deals under the menu (SEO review M10, owner-approved deals 21 Dec 2026) and branch addresses (M1) */
+.menu-deals { max-width: 1400px; margin: clamp(50px, 6vw, 80px) auto 0; padding: 0 var(--pad); }
+.menu-deals__note { padding-top: 16px; color: var(--soft); }
+.branch__addr { margin-top: 12px; font-style: normal; color: var(--mute); font-size: 1rem; line-height: 1.4; }

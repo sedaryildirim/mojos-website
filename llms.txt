@@ -3,10 +3,10 @@
 > Rock 'n' roll burgers, hot dogs, pizza and fried chicken. 4 branches on 2 islands in Thailand: Lamai and Nathon on Koh Samui, Chaloklum and Thong Sala on Koh Phangan. Order delivery on GrabFood (Koh Samui) or KPG Delivery (Koh Phangan). Sunday roast at Lamai.
 
 ## Branches
-- Mojo's Lamai, Koh Samui: open daily 15:00 to 22:30, Sundays from 12:00. Sunday roast every Sunday from 12:00 until it runs out, walk-in. Order on GrabFood: https://app.grab.com/s/g5Jw4bQ9. Map: https://maps.app.goo.gl/j266xn1qLNvqVzrd9
-- Mojo's Nathon, Koh Samui: open daily 12:00 to 21:00. Order on GrabFood: https://app.grab.com/s/3viSvutK. Map: https://maps.app.goo.gl/tS8P7JckbCEsXVNx6
-- Mojo's Chaloklum, Koh Phangan: open daily 12:00 to 22:00. Order on KPG Delivery: https://delivery-kpg.com/stores/mojos-chaloklum. Map: https://maps.app.goo.gl/wGY6K9z6U5o7jAU28
-- Mojo's Thong Sala, Koh Phangan: open daily 12:00 to 22:00. Order on KPG Delivery: https://delivery-kpg.com/stores/mojos-thongsala. Map: https://maps.app.goo.gl/n9raTGmfM69uTBPA9
+- Mojo's Lamai, Koh Samui: 124/524 Had Lamai Rd, Tambon Maret, Amphoe Ko Samui, Surat Thani 84310. Open daily 15:00 to 22:30, Sundays from 12:00. Sunday roast every Sunday from 12:00 until it runs out, walk-in. Order on GrabFood: https://app.grab.com/s/g5Jw4bQ9. Map: https://maps.app.goo.gl/j266xn1qLNvqVzrd9
+- Mojo's Nathon, Koh Samui: 78, Ang Thong, Amphoe Ko Samui, Surat Thani 84140. Open daily 12:00 to 21:00. Order on GrabFood: https://app.grab.com/s/3viSvutK. Map: https://maps.app.goo.gl/tS8P7JckbCEsXVNx6
+- Mojo's Chaloklum, Koh Phangan: 9/10 Moo 7, Chaloklum, Ko Pha-ngan, Surat Thani 84280. Open daily 12:00 to 22:00. Order on KPG Delivery: https://delivery-kpg.com/stores/mojos-chaloklum. Map: https://maps.app.goo.gl/wGY6K9z6U5o7jAU28
+- Mojo's Thong Sala, Koh Phangan: Phangan Food Court, Thong Sala, Koh Phangan, Surat Thani 84280. Open daily 12:00 to 22:00. Order on KPG Delivery: https://delivery-kpg.com/stores/mojos-thongsala. Map: https://maps.app.goo.gl/n9raTGmfM69uTBPA9
 
 Times are Thailand time (Asia/Bangkok). No phone numbers are published.
 
@@ -61,6 +61,12 @@ Buttermilk fried chicken: marinated, buttermilk battered & fried in a herb & spi
 - Wine 190: house white or house red
 - Beer 100: leo, chang or singha; san miguel light 120
 - Soft drinks 60: coca cola, diet coke, coke zero, sprite, fanta, tonic, soda water, ginger ale or schweppes lime; water 20
+
+### Dine-in deals (Lamai and Nathon, every day, dine-in only)
+- Pizza + fries from 270: any pizza + fries + soft drink
+- Burger meal 289: any burger + fries + soft drink
+- Fried chicken from 290: any 2 fried chicken + fries + soft drink
+- Hot dog + fries 290: any hot dog + fries + soft drink
 
 ### Sunday roast (Lamai only, Sundays from 12:00 until it runs out)
 - Beef 590: australian angus picanha
