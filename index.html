@@ -3,6 +3,25 @@
 <head>
 <link rel="canonical" href="https://mojosth.com/">
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18657160440"></script>
+<script>/* Google Ads tag for the Lamai campaign (owner, 31 Dec 2026): counts clicks to GrabFood, KPG Delivery, Google Maps and the menu PDF, with the branch, so the ads are judged on real actions */
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', 'AW-18657160440');
+(function () {
+  var branch = { g5Jw4bQ9: 'lamai', '3viSvutK': 'nathon', 'mojos-chaloklum': 'chaloklum', 'mojos-thongsala': 'thong-sala',
+    j266xn1qLNvqVzrd9: 'lamai', tS8P7JckbCEsXVNx6: 'nathon', wGY6K9z6U5o7jAU28: 'chaloklum', n9raTGmfM69uTBPA9: 'thong-sala' };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.href;
+    var ev = /app\.grab\.com/.test(h) ? 'grab_click' : /delivery-kpg\.com/.test(h) ? 'kpg_click'
+      : /maps\.app\.goo\.gl/.test(h) ? 'directions_click' : /menu\.pdf/.test(h) ? 'menu_download' : '';
+    if (ev) gtag('event', ev, { branch: branch[h.split('/').pop()] || '', link_url: h, transport_type: 'beacon' });
+  }, true);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mojo's | Rock 'n' roll burgers on Koh Samui and Koh Phangan</title>
 <meta name="description" content="Rock 'n' roll burgers, hot dogs, pizza and fried chicken at Lamai and Nathon on Koh Samui, and Chaloklum and Thong Sala on Koh Phangan. Eat in or order delivery.">
@@ -323,7 +342,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
     <div class="bill__names" aria-hidden="true"><noscript><div class="nm is-on"><span style="font-size:17vw">Rock 'n' roll</span><span style="font-size:17vw">burgers</span></div></noscript></div>
     <div class="bill__acts" aria-hidden="true"><div class="act"><img src="img/cut-mojo.webp" srcset="img/cut-mojo-900.webp 900w, img/cut-mojo.webp 1700w" sizes="(max-width: 759px) 116vw, (max-aspect-ratio: 1/1) 94vw, 49vw" alt="" width="1700" height="1060" decoding="async" fetchpriority="low"></div><div class="act"><img src="img/cut-chicago.webp" srcset="img/cut-chicago-900.webp 900w, img/cut-chicago.webp 1700w" sizes="(max-width: 759px) 116vw, (max-aspect-ratio: 1/1) 94vw, 49vw" alt="" width="1700" height="1060" loading="lazy" decoding="async" fetchpriority="low"></div><div class="act"><img src="img/cut-pepperoni.webp" srcset="img/cut-pepperoni-900.webp 900w, img/cut-pepperoni.webp 1700w" sizes="(max-width: 759px) 116vw, (max-aspect-ratio: 1/1) 94vw, 49vw" alt="" width="1700" height="1060" loading="lazy" decoding="async" fetchpriority="low"></div><div class="act"><img src="img/cut-bbq.webp" srcset="img/cut-bbq-900.webp 900w, img/cut-bbq.webp 1700w" sizes="(max-width: 759px) 116vw, (max-aspect-ratio: 1/1) 94vw, 49vw" alt="" width="1700" height="1060" loading="lazy" decoding="async" fetchpriority="low"></div><div class="act"><img src="img/cut-new-york.webp" srcset="img/cut-new-york-900.webp 900w, img/cut-new-york.webp 1700w" sizes="(max-width: 759px) 116vw, (max-aspect-ratio: 1/1) 94vw, 49vw" alt="" width="1700" height="1060" loading="lazy" decoding="async" fetchpriority="low"></div><div class="act"><img src="img/cut-cheese.webp" srcset="img/cut-cheese-900.webp 900w, img/cut-cheese.webp 1700w" sizes="(max-width: 759px) 116vw, (max-aspect-ratio: 1/1) 94vw, 49vw" alt="" width="1700" height="1060" loading="lazy" decoding="async" fetchpriority="low"></div></div>
     <div class="bill__foot">
-      <div class="bill__info" aria-live="off"><div class="inf is-on" data-name="Mojo" data-kind="burger"><h3>Mojo Burger <b>180</b></h3><p>the house burger: onion, pickles, ketchup &amp; mustard. double patty 270</p></div><div class="inf" data-name="Chicago" data-kind="dog"><h3>Chicago Dog <b>200</b></h3><p>red onion jam, onion, pickled onion, pickles &amp; mustard in a house-made bun</p></div><div class="inf" data-name="Pepperoni" data-kind="pizza"><h3>Pepperoni Pizza <b>220</b></h3><p>the classic, with a sweet kick from the hot honey</p></div><div class="inf" data-name="BBQ" data-kind="burger"><h3>BBQ Burger <b>200</b></h3><p>smoked bacon, american cheese &amp; bbq sauce. double patty 290</p></div><div class="inf" data-name="New York" data-kind="dog"><h3>New York Dog <b>200</b></h3><p>sauerkraut, red onion jam, onion, pickles &amp; mustard in a house-made bun</p></div><div class="inf" data-name="Cheese" data-kind="pizza"><h3>Cheese Pizza <b>180</b></h3><p>just the three: mozzarella, cheddar &amp; parmesan</p></div></div>
+      <div class="bill__info" aria-live="off"><div class="inf is-on" data-name="Mojo" data-kind="burger"><h3>Mojo Burger <b>180</b></h3><p>the house burger: onion, pickles, ketchup &amp; mustard. double patty 270</p></div><div class="inf" data-name="Chicago" data-kind="dog"><h3>Chicago Dog <b>200</b></h3><p>red onion jam, onion, pickled onion, pickles &amp; mustard</p></div><div class="inf" data-name="Pepperoni" data-kind="pizza"><h3>Pepperoni Pizza <b>220</b></h3><p>the classic, with a sweet kick from the hot honey</p></div><div class="inf" data-name="BBQ" data-kind="burger"><h3>BBQ Burger <b>200</b></h3><p>bacon, american cheese &amp; bbq sauce. double patty 290</p></div><div class="inf" data-name="New York" data-kind="dog"><h3>New York Dog <b>200</b></h3><p>sauerkraut, red onion jam, onion, pickles &amp; mustard</p></div><div class="inf" data-name="Cheese" data-kind="pizza"><h3>Cheese Pizza <b>180</b></h3><p>just the three: mozzarella, cheddar &amp; parmesan</p></div></div>
       <div class="bill__cta"><a class="btn btn--red" href="#order" data-open-order>Order now</a><a class="btn btn--line" href="#menu">See the menu</a></div>
     </div>
     <ol class="bill__dots"><li><button type="button" data-i="0" aria-label="Show Mojo Burger"><span>Mojo Burger</span></button></li><li><button type="button" data-i="1" aria-label="Show Chicago Dog"><span>Chicago Dog</span></button></li><li><button type="button" data-i="2" aria-label="Show Pepperoni Pizza"><span>Pepperoni Pizza</span></button></li><li><button type="button" data-i="3" aria-label="Show BBQ Burger"><span>BBQ Burger</span></button></li><li><button type="button" data-i="4" aria-label="Show New York Dog"><span>New York Dog</span></button></li><li><button type="button" data-i="5" aria-label="Show Cheese Pizza"><span>Cheese Pizza</span></button></li></ol>
@@ -393,12 +412,12 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
   <div class="menu__panels">
     <div role="tabpanel" id="p-0" aria-labelledby="tab-0">
       <h3 class="menu__ph">Burgers</h3>
-      <p class="menu__intro">black angus chuck &amp; brisket, in a brioche bun we bake ourselves. prices are for a single / double patty</p>
+      <p class="menu__intro">black angus chuck &amp; brisket in a brioche bun. prices are for a single / double patty</p>
       <ul class="dishes">
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/mojo-burger.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Mojo Burger<em class="fav">House favourite</em></span><span class="dish__lead"></span><span class="dish__p">180 / 270</span><span class="dish__d">the house burger: onion, pickles, ketchup &amp; mustard</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/diner-burger.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Diner Burger</span><span class="dish__lead"></span><span class="dish__p">190 / 280</span><span class="dish__d">lettuce, tomato, onion, pickles, ketchup &amp; mustard</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/the-gringo.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">The Gringo</span><span class="dish__lead"></span><span class="dish__p">190 / 280</span><span class="dish__d">american cheese, jalapeños, pickles, red onion &amp; mojo’s sauce</span></li>
-      <li class="dish dish--pic"><img class="dish__img" src="img/menu/bbq-burger.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">BBQ Burger</span><span class="dish__lead"></span><span class="dish__p">200 / 290</span><span class="dish__d">smoked bacon, american cheese &amp; bbq sauce</span></li>
+      <li class="dish dish--pic"><img class="dish__img" src="img/menu/bbq-burger.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">BBQ Burger</span><span class="dish__lead"></span><span class="dish__p">200 / 290</span><span class="dish__d">bacon, american cheese &amp; bbq sauce</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/big-blue.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Big Blue</span><span class="dish__lead"></span><span class="dish__p">200 / 290</span><span class="dish__d">blue cheese, onion jam, lettuce, tomato &amp; garlic mayo</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/chicken-burger.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Chicken Burger</span><span class="dish__lead"></span><span class="dish__p">180</span><span class="dish__d">buttermilk fried chicken breast, lettuce, pickles &amp; mayo</span></li>
       </ul>
@@ -410,7 +429,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
     </div>
     <div role="tabpanel" id="p-1" aria-labelledby="tab-1">
       <h3 class="menu__ph">Hot dogs</h3>
-      <p class="menu__intro">8-inch beef hot dogs in house-made buns</p>
+      <p class="menu__intro">beef hot dogs, three ways</p>
       <ul class="dishes">
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/classic-dog.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Classic Dog</span><span class="dish__lead"></span><span class="dish__p">200</span><span class="dish__d">onion, pickles, ketchup &amp; mustard</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/chicago-dog.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Chicago Dog</span><span class="dish__lead"></span><span class="dish__p">200</span><span class="dish__d">red onion jam, onion, pickled onion, pickles &amp; mustard</span></li>
@@ -423,7 +442,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
     </div>
     <div role="tabpanel" id="p-2" aria-labelledby="tab-2">
       <h3 class="menu__ph">Pizza</h3>
-      <p class="menu__intro">our own dough &amp; tomato sauce, three cheeses, garlic butter &amp; hot honey</p>
+      <p class="menu__intro">tomato sauce, three cheeses, garlic butter &amp; hot honey</p>
       <ul class="dishes">
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/cheese-pizza.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Cheese</span><span class="dish__lead"></span><span class="dish__p">180</span><span class="dish__d">just the three: mozzarella, cheddar &amp; parmesan</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/pork-sausage-pizza.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Pork Sausage</span><span class="dish__lead"></span><span class="dish__p">200</span><span class="dish__d">pork shoulder with fennel, garlic &amp; smoked paprika</span></li>
@@ -454,7 +473,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
       <h3 class="menu__ph">Shakes &amp; desserts</h3>
       <ul class="dishes">
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/brownie-shake.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Brownie Shake</span><span class="dish__lead"></span><span class="dish__p">180</span><span class="dish__d">vanilla ice cream, our own brownie &amp; chocolate sauce</span></li>
-      <li class="dish dish--pic"><img class="dish__img" src="img/menu/honeycomb-malt-shake.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Honeycomb Malt Shake</span><span class="dish__lead"></span><span class="dish__p">180</span><span class="dish__d">vanilla ice cream blended with malt &amp; our own honeycomb</span></li>
+      <li class="dish dish--pic"><img class="dish__img" src="img/menu/honeycomb-malt-shake.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Honeycomb Malt Shake</span><span class="dish__lead"></span><span class="dish__p">180</span><span class="dish__d">vanilla ice cream blended with malt &amp; honeycomb</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/chocolate-brownie.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Chocolate Brownie</span><span class="dish__lead"></span><span class="dish__p">150</span><span class="dish__d">rich dark chocolate, baked in house, with a scoop of vanilla</span></li>
       <li class="dish dish--pic"><img class="dish__img" src="img/menu/ice-cream.webp" alt="" width="288" height="288" loading="lazy" decoding="async"><span class="dish__n">Ice Cream</span><span class="dish__lead"></span><span class="dish__p">90</span><span class="dish__d">vanilla</span></li>
       </ul>
@@ -525,7 +544,7 @@ try { var pal = localStorage.getItem("mojos-mode"); if (pal !== "diner" && pal !
           <picture><source type="image/webp" srcset="img/food/honeycomb-malt-shake-480.webp 480w, img/food/honeycomb-malt-shake-800.webp 800w" sizes="calc(100vw - 40px)"><img class="spot__inline" src="img/food/honeycomb-malt-shake.jpg" alt="Honeycomb Malt Shake" width="800" height="800" loading="lazy" decoding="async"></picture>
           <h3 class="spot__n">Honeycomb Malt Shake</h3>
           <p class="spot__meta"><span class="spot__p">180</span></p>
-          <p class="spot__d">vanilla ice cream blended with malt &amp; our own honeycomb</p>
+          <p class="spot__d">vanilla ice cream blended with malt &amp; honeycomb</p>
         </li>
         <li class="spot__step" data-i="5">
           <span class="spot__no">06 / 06</span>
