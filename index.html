@@ -18,7 +18,11 @@ gtag('config', 'AW-18657160440');
     var h = a.href;
     var ev = /app\.grab\.com/.test(h) ? 'grab_click' : /delivery-kpg\.com/.test(h) ? 'kpg_click'
       : /maps\.app\.goo\.gl/.test(h) ? 'directions_click' : /menu\.pdf/.test(h) ? 'menu_download' : '';
-    if (ev) gtag('event', ev, { branch: branch[h.split('/').pop()] || '', link_url: h, transport_type: 'beacon' });
+    var b = branch[h.split('/').pop()] || '';
+    if (ev) gtag('event', ev, { branch: b, link_url: h, transport_type: 'beacon' });
+    // Lamai campaign conversions (owner, 31 Dec 2026): only Lamai GrabFood and Lamai directions clicks count
+    var conv = { grab_click: 'AW-18657160440/OcQfCP28qtkdEPjZtsBF', directions_click: 'AW-18657160440/ZfGlCIC9qtkdEPjZtsBF' }[ev];
+    if (conv && b === 'lamai') gtag('event', 'conversion', { send_to: conv, transport_type: 'beacon' });
   }, true);
 })();
 </script>
